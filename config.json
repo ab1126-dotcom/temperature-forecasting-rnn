@@ -1,0 +1,6 @@
+{
+    "model_type": "RNN",
+    "input_days": 7,
+    "hidden_size": 32,
+    "epochs": 100
+}
