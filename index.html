@@ -1,0 +1,42 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Temperature Forecasting | RNN</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="container">
+        <header>
+            <h1>Temperature Forecasting</h1>
+            <p>AI Powered RNN Prediction System</p>
+        </header>
+
+        <main class="card">
+            <h2>Enter Last 7 Days Temperature</h2>
+            <p class="description">
+                Enter daily temperatures in Celsius.
+            </p>
+
+            <div class="inputs" id="temperatureInputs"></div>
+
+            <button id="predictButton" onclick="predictTemperature()">
+                Predict Next Day
+            </button>
+
+            <div id="result" class="result">
+                Your prediction will appear here.
+            </div>
+        </main>
+
+        <footer>
+            <p>Powered by PyTorch RNN | Temperature Forecasting Project</p>
+        </footer>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
